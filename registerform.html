@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./registeration.css">
+
+</head>
+
+<body>
+    <div class="main">
+        <div class="main1">
+            <div class="one">
+                <img src="./register.png" alt="logo">
+                <p>mcdonald's</p>
+            </div>
+            <div class="two">
+                <h3>Welcome to the McDonald's Family!</h3>
+                <p>Create your account and get ready to enjoy your favourite meals, exclusive offers and delicious
+                    surprises</p>
+            </div>
+            <form action="./index.html" id="three" onsubmit="return myfunction()" >
+                <div class="threeinfo">
+                    <h3>Register</h3>
+                    <label for="#email">email:</label><br>
+
+                    <input type="email" placeholder="enter the email" value="" name="email" id="email" oninput="one()"><br>
+                    <p id="error"></p>
+                    <br>
+                    <label for="">Username:</label><br>
+                    <input type=" text" placeholder="username" name="name" id="username" oninput="foru()"><br><br>
+                <p id="useradd"></p>
+                </div>
+
+                <div class="threepass">
+                    <div class="timepassone">
+                        <label for="">Password:</label>
+                        <input type="password"  name="password" autocomplete="off" value="" id="password" oninput="forpass()">
+                    <p id="passerror"></p>
+                    </div>
+                    <div class="timepasstwo">
+                        <label for=""> Confirm Password:</label>
+                        <input type="password" value="" name="" autocomplete="off" id="repassword" oninput="forrepass()">
+                        <P id="repasserror"></P>
+                    </div>
+
+                </div>
+                <br>
+                
+                <h3>Your Details</h3><br>
+
+                <div class="threedetail">
+                    <div class="threeone">
+                        <label for="fname">First Name:</label>
+                        <input type="text"  id=fname placeholder="first name" name="first name" oninput="forfname()">
+                    <P id="nerror"></P>
+                    </div>
+                    <div class="threetwo">
+                        <label for="">Last Name:</label>
+                        <input type="text" placeholder="last name" name="last name" id="lname" oninput="forlname()">
+                    <p id="lerror"></p>
+                    </div>
+                </div>
+                <div class="four">
+                <label for="">Phone Number:</label><br>
+                <input type="number" name="number" maxlength="10" id="pnumber" oninput="fornum()"> 
+                <p id="numerror" ></p><br>
+<br></div>
+<div class="five">
+      <button id="b1">Register</button>
+                <!-- <button id="b1"><a href="./index.html">Register</a></button> -->
+                <br>
+                
+                <p>You Already Have An Account?<a href="./login.html">Login</a> </p>
+                </div>
+            </div>
+            </form>
+        </div>
+    </div>
+    <script src="./register.js"></script>
+    <script src="registrationlocalstorage.js"></script>
+</body>
+
+</html>

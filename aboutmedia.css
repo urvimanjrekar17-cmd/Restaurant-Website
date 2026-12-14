@@ -1,0 +1,100 @@
+@media (max-width: 550px) {
+
+
+    .main {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+        background-size: 100% auto;
+    }
+
+
+    .nav {
+        width: 100%;
+        height: 75px;
+        justify-content: space-around;
+        /* background-color: pink; */
+        padding: 0 15px;
+        margin: 0px;
+    }
+
+    .nav .logo {
+        width: auto;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo h1::first-letter {
+        font-size: 35px;
+    }
+
+    .nav .list {
+        display: none;
+    }
+
+    .nav .end {
+        /* width: 50%; */
+        display: flex;
+        align-items: center;
+        background-color: black;
+
+    }
+
+    .png {
+        width: 50%;
+        gap: 15px;
+        /* justify-content: end; */
+    }
+
+    .fa-bars {
+        display: block;
+        font-size: 28px;
+        color: white;
+    }
+
+    .end .png i:nth-child(1),
+    .end .png i:nth-child(3) {
+        display: none;
+    }
+    .end .png i:nth-child(2)
+     {font-size: 30px;
+        display: block;
+        
+
+    }
+
+    .input input{
+        display: none;
+    }
+
+
+        .one  h1{
+    font-size: 19px;
+}
+.one h1:first-letter{
+font-size: 40px;
+}
+.one p{
+    font-size: 16px;
+}
+.foot .flist1::first-line{
+    font-size: 19px;
+}
+.foot .flist2::first-line{
+
+    font-size: 19px;
+
+}
+.three .flist2 li i{
+    font-size: 18px;
+}
+.four h1{
+  
+    font-size: 19px;
+}
+.four i{
+    font-size: 18px;
+}
+}

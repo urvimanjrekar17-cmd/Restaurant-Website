@@ -1,0 +1,199 @@
+@media(max-width:550px) {
+.main{
+    /* height: auto; */
+    /* background-color:pink; */
+}
+    .nav {
+        width: 100%;
+    }
+
+    .logo h1 {
+        font-size: 40px;
+    }
+
+    .logo {
+        width: 10%;
+
+    }
+
+    .nav .list {
+        display: none
+    }
+
+    .list ul li {
+        width: 50px;
+    }
+
+    .list ul li a {}
+
+    .nav .end {
+        /* display: none; */
+        /* /* color: yellow; */
+         background-color: black; 
+      
+
+    }
+
+    .fa-bars {
+    
+        width: 100%;
+        font-size: 32px;
+        color: white;
+        display: block;
+    }
+
+ 
+ .end .png{
+    position: relative;
+ }
+
+    .end .png i {
+        display: none;
+    }
+
+    .end .png i:nth-child(1) {
+        display: block;
+        position: absolute;
+        left: 20vw;
+    }
+
+    .input, .input input {
+        display: none;
+    }
+
+   /* for content */
+  .heading .intro{
+    font-size: 23px;
+    display: none;
+  }
+   
+ 
+  .heading{
+    /* height:700px ; */
+    display: none;
+
+  }
+  .cont{
+     height: 6000px;
+    
+    
+  }
+
+ .cont .intro2{
+    display: block;
+    
+  }
+ 
+ 
+
+  .cont .offers{
+    /* height: 500px; */
+        height: 495px;
+     background-image: conical-gradient(at 90 deg,black,grey,rgb(74, 70, 70));
+     grid-template-columns: 80%;
+
+  }
+  .intro2{
+    height: 900px;
+  }
+  
+  .offers .left{
+    height: 200px;
+    padding: 25px;
+    padding-left: 30px;
+    
+    
+  }
+.left img{
+width: 130px;
+
+}
+.left .right p{
+    font-size: 18px;
+}
+.left .right h1{
+    font-size: 30px;
+}
+.left .right button{
+    width: 100px;
+}
+.up .head3{
+    background-color: rgba(0, 0, 0, 0.466);
+    border-radius: 50px;
+    font-size: 30px;
+}
+@keyframes move {
+    0% {
+        font-size: 18px;    }
+
+    50% {
+        font-size: 20px;
+    }
+
+
+    100% {
+        font-size: 18px;
+    }
+}
+#menu{
+    background-color:red;
+    /* height: 4040px; */
+    height:4000px;
+   
+}
+#menu .up{
+    height: 120px;
+background-color: green;
+}
+#menu .down{
+    height: 3090px;
+    background-color: yellow;
+    grid-template-columns: 43% 43%;
+    grid-template-rows: 13% 13%;
+    justify-content: center;
+    /* height: 4440px; */
+    /* grid-template-columns: 40% 40%; */
+    /* grid-template-rows:12% 12%; */
+}
+.down .more{
+    /* height: 300px; */
+} 
+/* .down2{
+    height:200px;
+    p
+} */
+/* .down3 {
+
+    padding: 10px;
+
+
+} */
+.one  h1{
+    font-size: 19px;
+}
+.one h1:first-letter{
+font-size: 40px;
+}
+.one p{
+    font-size: 16px;
+}
+.foot .flist1::first-line{
+    font-size: 19px;
+}
+.foot .flist2::first-line{
+
+    font-size: 19px;
+
+}
+.three .flist2 li i{
+    font-size: 18px;
+}
+.four h1{
+  
+    font-size: 19px;
+}
+.four i{
+    font-size: 18px;
+}
+
+}

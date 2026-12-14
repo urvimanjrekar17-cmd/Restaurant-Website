@@ -1,0 +1,364 @@
+
+@media (max-width: 550px) {
+
+
+    .main {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+        background-size: 100% auto;
+    }
+
+
+    .nav {
+        width: 100%;
+        height: 75px;
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .nav .logo {
+        width: auto;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo h1::first-letter {
+        font-size: 35px;
+    }
+
+    .nav .list {
+        display: none;
+    }
+
+    .nav .end {
+        width: auto;
+        display: flex;
+        align-items: center;
+        background-color: black;
+    }
+
+    .png {
+        width: auto;
+        gap: 15px;
+    }
+
+    .fa-bars {
+        display: block;
+        font-size: 28px;
+        color: white;
+    }
+
+    .end .png i:nth-child(1),
+    .end .png i:nth-child(3) {
+        display: none;
+    }
+    .end .png i:nth-child(2)
+     {
+        display: block;
+    }
+
+    .input {
+        display: none;
+    }
+
+  
+    .cont {
+        width: 100%;
+        height: auto;
+    }
+
+   
+    .heading {
+        display: none;
+    }
+
+    .heading .intro {
+        display: none;
+    }
+
+ 
+    .cont .intro2 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        background-size: 100% 100%;
+    }
+
+    .intro2 .image {
+        width: 100%;
+        height: 300px;
+        background-size: 100% 100%;
+    }
+
+    .intro2 .introheading {
+        width: 100%;
+        height: auto;
+        min-height: 300px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .intro2 .head2 {
+        font-size: 35px;
+        line-height: 55px;
+    }
+
+    .intro2 .introheading p {
+        font-size: 16px;
+        line-height: 23px;
+    }
+
+    .intro2 .introheading button {
+        margin: 20px 0;
+    }
+
+    /* OFFERS */
+    .cont .offers {
+        width: 100%;
+        height: auto;
+        min-height: 480px;
+        display: grid;
+        grid-template-columns: 90%;
+        grid-auto-rows: auto;
+        justify-content: center;
+        align-content: center;
+        gap: 20px;
+        padding: 20px 0;
+        /* background-image: conic-gradient(
+            from 90deg,
+            black,
+            grey,
+            rgb(74, 70, 70)
+        ); */
+    }
+
+    .offers .left {
+        width: 100%;
+        height: 190px;
+        padding: 15px;
+        gap: 12px;
+        justify-content:space-evenly;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
+    .left img {
+        width: 130px;
+        /* height: 130px; */
+        object-fit: cover;
+    }
+
+    .left .right {
+        line-height: 35px;
+    }
+
+    .left .right p {
+        font-size: 15px;
+    }
+
+    .left .right h1 {
+        font-size: 30px;
+    }
+
+    .left .right button {
+        width: 100px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    #menu {
+        width: 100%;
+        height: auto;
+        /* background-color: red; */
+    }
+
+    #menu .up {
+        width: 100%;
+        height: auto;
+        min-height: 120px;
+        padding: 15px 0;
+    }
+
+    .up .head3 {
+        font-size: 30px;
+        margin-bottom: 20px;
+        background-color: rgba(0, 0, 0, 0.466);
+        border-radius: 50px;
+    }
+
+    .list2 {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        width: 95%;
+        margin: auto;
+        font-size: 12px;
+    }
+
+    .list2 li {
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    @keyframes move {
+        0%, 100% {
+            font-size: 12px;
+        }
+
+        50% {
+            font-size: 14px;
+        }
+    }
+
+ 
+    #menu .down {
+        width: 100%;
+        height: auto;
+        display: grid;
+        /* grid-template-columns: repeat(2, minmax(150px, 1fr)); */
+         grid-auto-rows: auto;
+           grid-template-columns: repeat(2, minmax(0, 1fr));
+         
+    
+        grid-template-rows:none;
+        gap: 10px;
+        justify-content: center;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .down .more {
+        width: 100%;
+        /* height: auto; */
+        /* min-width: 0; */
+        border-radius: 15px;
+    }
+
+    .more .up1 {
+        width: 100%;
+        height: 150px;
+    }
+
+    .more img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .more .down2 {
+        width: 100%;
+        height: auto;
+        min-height: 190px;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .down2 h3 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .down2 p {
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    .down3 {
+        padding: 10px 0;
+        align-items: center;
+    }
+
+    .money p {
+        font-size: 13px;
+    }
+
+    .order {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* FOOTER
+    .foot {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 10px;
+        padding: 25px 12px;
+        align-items: start;
+        justify-items: start;
+        box-sizing: border-box;
+    }
+
+    .one h1 {
+        font-size: 19px;
+    }
+
+    .one h1:first-letter {
+        font-size: 35px;
+    }
+
+    .one p {
+        font-size: 13px;
+    }
+
+    .foot .flist1::first-line,
+    .foot .flist2::first-line {
+        font-size: 19px;
+    }
+
+    .foot .flist1 li,
+    .foot .flist2 li {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .three .flist2 li i {
+        font-size: 14px;
+    }
+
+    .four h1 {
+        font-size: 19px;
+    }
+
+    .four i {
+        font-size: 18px;
+        margin-right: 8px;
+    } */
+
+    .one  h1{
+    font-size: 19px;
+}
+.one h1:first-letter{
+font-size: 40px;
+}
+.one p{
+    font-size: 16px;
+}
+.foot .flist1::first-line{
+    font-size: 19px;
+}
+.foot .flist2::first-line{
+
+    font-size: 19px;
+
+}
+.three .flist2 li i{
+    font-size: 18px;
+}
+.four h1{
+  
+    font-size: 19px;
+}
+.four i{
+    font-size: 18px;
+}
+
+}
